@@ -1,0 +1,146 @@
+/* ======== COLOR PALETTE (Professional Tech Theme) ========
+   Background: #f7f9fc (soft light)
+   Text:       #1a1a1a (dark grey, clean)
+   Muted:      #555 (secondary text)
+   Accent:     #2563eb (blue - professional)
+   Card:       #ffffff (white boxes)
+   Border:     #e5e7eb (light grey)
+============================================================ */
+
+:root {
+  --bg: #f7f9fc;
+  --text: #1a1a1a;
+  --muted: #555;
+  --accent: #2563eb;
+  --card: #ffffff;
+  --border: #e5e7eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 28px;
+}
+
+/* HEADER / HERO */
+.hero {
+  padding: 48px 0 24px;
+  background: #ffffff;
+  border-bottom: 1px solid var(--border);
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin: 0;
+}
+
+.name {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.subtitle {
+  color: var(--muted);
+  margin-top: 6px;
+  font-size: 18px;
+}
+
+.links a {
+  color: var(--accent);
+  text-decoration: none;
+  margin-right: 18px;
+  font-weight: 600;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
+
+/* SECTIONS */
+section {
+  margin: 28px 0;
+  background: var(--card);
+  padding: 22px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+}
+
+h2 {
+  margin-top: 0;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 6px;
+  font-size: 24px;
+}
+
+/* SKILLS GRID */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skills-grid li {
+  background: #f0f4ff;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border-left: 4px solid var(--accent);
+  font-weight: 500;
+}
+
+/* PROJECTS */
+.project {
+  padding: 16px 0;
+  border-top: 1px solid var(--border);
+}
+
+.project h3 {
+  margin: 0 0 4px;
+}
+
+.mono {
+  font-family: monospace;
+  background: #eef2ff;
+  padding: 3px 6px;
+  border-radius: 4px;
+}
+
+/* EXPERIENCE */
+.job h4 {
+  margin: 0 0 4px;
+  color: var(--accent);
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 24px 0 40px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* MOBILE RESPONSIve */
+@media (max-width: 600px) {
+  .container {
+    padding: 18px;
+  }
+  .hero h1 {
+    font-size: 28px;
+  }
+}
